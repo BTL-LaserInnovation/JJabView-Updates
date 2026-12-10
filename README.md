@@ -4,7 +4,7 @@ Windows x64 distribution packages for JjabView. This repository contains release
 
 ## Windows V2
 
-Download the Windows x64 installer or portable ZIP for your role from [JJabView V2 0.1.38](https://github.com/BTL-LaserInnovation/JJabView-Updates/releases/tag/rust-v0.1.38). Update both Client and Remote to use the new still-screen and file-transfer features.
+Download the Windows x64 installer or portable ZIP for your role from [JJabView V2 0.1.39](https://github.com/BTL-LaserInnovation/JJabView-Updates/releases/tag/rust-v0.1.39). 0.1.39 adds one-time direct invitations in both standalone Remote and Windows Client, keeps active direct sessions during a Server outage, and shows update progress for each device.
 
 ## Legacy Windows releases
 
