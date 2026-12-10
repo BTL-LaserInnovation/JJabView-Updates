@@ -9,3 +9,7 @@ Close the applications before the first manual upgrade from 1.0.2 or earlier. Ba
 Portable packages do not install the optional privileged Remote desktop service. Updates retain settings and keep the previous installation as a recovery backup. Interactive UI/UAC and installed-service update checks remain manual.
 
 Every stable release uses tag `v<major.minor.patch>` and includes three role ZIPs plus `jjabview-update.json` (schema 1, version, notes, role, assetName, size and SHA-256). Publish all four assets together. The application uses the public GitHub Releases API without distributing credentials.
+
+## Windows V2 roadmap
+
+[Video quality and file transfer improvement plan (한국어)](docs/video-quality-file-transfer-plan.md)
